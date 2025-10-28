@@ -30,7 +30,7 @@ SECRET_KEY = 'django-insecure-49f13b#aiy8xm4%c*1$r9_-_!#9dg$pkghd5kkcdxs&ckarrp3
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['localhost', '127.0.0.1', 'fitmate-la23.onrender.com']
 
 
 # Application definition
